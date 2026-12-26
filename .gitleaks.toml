@@ -1,0 +1,11 @@
+# gitleaks configuration. The redaction tests in test/ deliberately contain
+# fake credential-shaped strings (tokens, a generated PEM block); everything
+# else in the tree is scanned with the default rule set.
+title = "google-analytics-axi"
+
+[allowlist]
+description = "test fixtures for redaction (fake tokens, generated keys) and the npm lockfile"
+paths = [
+  '''(^|/)test/.*''',
+  '''(^|/)package-lock\.json$''',
+]

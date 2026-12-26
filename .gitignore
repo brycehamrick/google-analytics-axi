@@ -1,0 +1,25 @@
+# Secrets - never commit. Google key files and OAuth caches are JSON, so the
+# specific names below are ignored wherever they appear in the tree.
+*service-account*.json
+*service_account*.json
+*serviceaccount*.json
+*-sa-key*.json
+*-key.json
+credentials*.json
+application_default_credentials.json
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+.gcloud/
+.google-analytics-axi/
+
+# Dependencies and build caches
+node_modules/
+*.log
+*.tsbuildinfo
+.vitest/
+
+# OS
+.DS_Store

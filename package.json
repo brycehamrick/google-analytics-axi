@@ -1,0 +1,60 @@
+{
+  "name": "google-analytics-axi",
+  "version": "0.1.0",
+  "description": "AXI-compliant CLI for Google Analytics - accounts, properties, key events, custom dimensions and metrics, annotations, data streams and Google Ads links over the Admin API, plus core, realtime, funnel, conversions, pivot and compatibility reports over the Data API, with token-efficient TOON output.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Bryce Hamrick",
+  "keywords": [
+    "axi",
+    "google-analytics",
+    "analytics",
+    "ga4",
+    "google",
+    "cli",
+    "agent",
+    "reporting",
+    "toon"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brycehamrick/google-analytics-axi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brycehamrick/google-analytics-axi/issues"
+  },
+  "homepage": "https://github.com/brycehamrick/google-analytics-axi#readme",
+  "bin": {
+    "google-analytics-axi": "bin/google-analytics-axi.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "pretest": "npm run build",
+    "test": "vitest run",
+    "catalog:generate": "node scripts/generate-catalog.mjs",
+    "catalog:check": "node scripts/generate-catalog.mjs --check",
+    "skill:check": "node scripts/check-skill.mjs",
+    "secrets:scan": "node scripts/scan-secrets.mjs",
+    "prepublishOnly": "npm run typecheck && npm test && npm run catalog:check && npm run skill:check && npm run secrets:scan && npm run build"
+  },
+  "dependencies": {
+    "axi-sdk-js": "^0.1.15"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "yaml": "^2.9.1"
+  }
+}

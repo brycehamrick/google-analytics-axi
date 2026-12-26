@@ -1,0 +1,12 @@
+# Append this entry to the END of the `community:` list in
+# https://github.com/kunchenguid/axi/blob/main/catalog.yaml
+# (keep indentation: two spaces before the dash, matching sibling entries;
+#  the list is chronological, not alphabetical)
+#
+# Update `url` if the GitHub repo name is not google-analytics-axi.
+
+  - name: google-analytics-axi
+    url: https://github.com/brycehamrick/google-analytics-axi
+    author: brycehamrick
+    domain: Analytics / Google Analytics
+    description: "Accounts, properties, key events, custom dimensions and metrics, annotations, Google Ads links, data streams and audiences over the Admin API, plus core, realtime, funnel, conversions and pivot reports over the Data API - a complete google-analytics-mcp port with every endpoint reachable, service-account or browser sign-in, disk-cached tokens, and token-efficient TOON output."
